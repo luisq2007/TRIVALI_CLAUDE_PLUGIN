@@ -1,0 +1,16 @@
+{
+  "name": "trivali",
+  "description": "Plugins de Trivali para Claude.",
+  "owner": {
+    "name": "Trivali",
+    "url": "https://trivali.app"
+  },
+  "plugins": [
+    {
+      "name": "trivali",
+      "source": "./trivali",
+      "description": "Conector de Trivali: gestión de usuarios administrativos, auditoría de accesos y cumplimiento de rondas.",
+      "version": "0.1.0"
+    }
+  ]
+}
