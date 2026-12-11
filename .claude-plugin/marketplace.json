@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "trivali",
-      "source": "./",
+      "source": "./trivali",
       "description": "Conector de Trivali: gestión de usuarios administrativos, auditoría de accesos, rondas y tareas."
     }
   ]
