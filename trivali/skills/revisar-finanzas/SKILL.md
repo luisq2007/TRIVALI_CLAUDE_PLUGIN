@@ -28,7 +28,7 @@ Solo el **superadmin** y los **administradores o gerentes con permiso de finanza
 
 El conector **no entrega el detalle por unidad ni por propietario** (quién debe cuánto). Si lo piden, da el agregado y ofrece el enlace:
 
-- `https://trivali.web.app/admin?section=reports` (o el `ver_en_dashboard` del resultado).
+- El enlace es el que trae el campo `ver_en_dashboard` del resultado; no lo armes por tu cuenta.
 - Indica: selecciona la comunidad y abre la pestaña **Morosos** de **Reportes** (aparece con el permiso de finanzas). El enlace no elige comunidad ni pestaña.
 
 No intentes deducirlo por otro camino.
@@ -40,7 +40,7 @@ No intentes deducirlo por otro camino.
 → "Al corte del 30 de noviembre, los propietarios de PH Quatrium adeudan USD 18,450.00 en mora (vencido): 23 propiedades morosas de 120 (19 %). Por antigüedad: USD 7,200.00 a 1–30 días, USD 4,100.00 a 31–60, USD 2,950.00 a 61–90, USD 1,700.00 a 91–120 y USD 2,500.00 a más de 120. Los saldos vienen de la carga de Peachtree; la antigüedad es estimada."
 
 **"¿Quiénes son los morosos?"**
-→ Da el total y la cantidad de propiedades, y luego: "El listado por unidad no está disponible aquí. Ábrelo en https://trivali.web.app/admin?section=reports, selecciona la comunidad y entra a Reportes → Morosos."
+→ Da el total y la cantidad de propiedades, y luego: "El listado por unidad no está disponible aquí. Ábrelo con el enlace del dashboard (el de `ver_en_dashboard`), selecciona la comunidad y entra a Reportes → Morosos."
 
 **"¿La deuda está al día?"**
 → Mira la fecha de corte: si es vieja, dilo ("los saldos son del 30 de septiembre; conviene cargar el ledger más reciente").

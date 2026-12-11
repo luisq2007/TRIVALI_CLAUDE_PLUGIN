@@ -44,7 +44,7 @@ Ambas aceptan `periodo` (`este_mes`, `esta_semana`, `mes_pasado`…) o `desde`/`
 → "En noviembre se crearon 58 tareas (20 de recurrencias). Hubo 97 cambios de estado sobre 51 tareas distintas; 40 pasaron a terminada y 3 a cancelada."
 
 **"¿Quién tiene más tareas vencidas?"**
-→ `tareas_desempeno { comunidades_id }` y lee el desglose por responsable. Si el detalle no alcanza, ofrece el tablero: https://trivali.web.app/admin?section=tasks (selecciona la comunidad).
+→ `tareas_desempeno { comunidades_id }` y lee el desglose por responsable. Si el detalle no alcanza, ofrece el enlace de `ver_en_dashboard` y di qué comunidad seleccionar.
 
 ## Reglas
 

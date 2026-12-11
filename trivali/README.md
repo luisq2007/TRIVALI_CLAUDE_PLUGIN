@@ -32,27 +32,18 @@ La conexión dura hasta 90 días; después hay que volver a iniciar sesión.
 
 ### claude.ai y Claude Desktop
 
-1. Comprime el contenido de este repo en un zip, sin `.git` (por ejemplo `zip -r ../trivali.zip . -x '.git/*' '*.DS_Store'`). `.claude-plugin/plugin.json` debe quedar en la raíz del zip.
+1. Comprime el contenido de esta carpeta (`trivali/`) en un zip. `.claude-plugin/plugin.json` debe quedar en la raíz del zip o dentro de una sola carpeta de primer nivel. Ya hay uno listo en `CLAUDE_PLUGIN/dist/trivali.zip`.
 2. En claude.ai ve a **Customize > Plugins > Upload plugin** y sube el zip.
 3. Abre el plugin, entra a la pestaña **Connectors** y conecta **trivali**. Inicia sesión con tu correo y contraseña de Trivali y el código de 2FA, y aprueba el acceso.
 
 ### Claude Code
 
 ```
-/plugin marketplace add <ruta>/TRIVALI_CLAUDE_PLUGIN
+/plugin marketplace add <ruta>/CLAUDE_PLUGIN
 /plugin install trivali@trivali
 ```
 
 Luego ejecuta `/mcp`, elige **trivali** y completa el inicio de sesión en el navegador.
-
-### Actualizar a una versión nueva
-
-Cada versión nueva sube `version` en `.claude-plugin/plugin.json`.
-
-- **Claude Code:** vuelve a agregar el marketplace (`claude plugin marketplace add <ruta>/TRIVALI_CLAUDE_PLUGIN`) y actualiza el plugin desde `/plugin`. Si la versión no cambia, Claude Code sigue usando la copia en caché.
-- **claude.ai y Claude Desktop:** arma el zip de nuevo y vuelve a subirlo en **Customize > Plugins**.
-
-Las herramientas nuevas del conector aparecen solas, porque vienen del servidor. Las skills y el README llegan solo al actualizar el plugin.
 
 ## Qué puede hacer
 
@@ -80,7 +71,7 @@ Toda escritura muestra primero una **vista previa** y solo se ejecuta cuando con
 
 ## Datos personales
 
-El conector **no entrega datos personales**: quién debe cuánto, quién entró y cuándo, datos de residentes o propietarios, cédulas, placas, teléfonos, correos ni saldos por unidad. Claude responde con el dato agregado y te da el enlace a la sección del dashboard donde está el detalle, por ejemplo `https://trivali.web.app/admin?section=reports`. El enlace no elige la comunidad ni la pestaña: Claude te dice cuál seleccionar y qué abrir (por ejemplo, Reportes → Morosos).
+El conector **no entrega datos personales**: quién debe cuánto, quién entró y cuándo, datos de residentes o propietarios, cédulas, placas, teléfonos, correos ni saldos por unidad. Claude responde con el dato agregado y te da el enlace a la sección del dashboard donde está el detalle. El enlace no elige la comunidad ni la pestaña: Claude te dice cuál seleccionar y qué abrir (por ejemplo, Reportes → Morosos).
 
 ## Cómo desconectar
 

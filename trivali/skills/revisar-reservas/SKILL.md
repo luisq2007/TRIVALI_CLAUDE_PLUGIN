@@ -19,7 +19,7 @@ Acepta `periodo` (`este_mes`, `mes_pasado`, `esta_semana`…) o `desde`/`hasta`,
 
 ## Datos personales
 
-No hay detalle por residente ni por unidad (quién reservó o quién no ha pagado). Si lo piden, ofrece https://trivali.web.app/admin?section=reservations (o el `ver_en_dashboard` del resultado) y di qué comunidad seleccionar.
+No hay detalle por residente ni por unidad (quién reservó o quién no ha pagado). Si lo piden, ofrece el enlace de `ver_en_dashboard` del resultado y di qué comunidad seleccionar.
 
 ## Ejemplos
 
