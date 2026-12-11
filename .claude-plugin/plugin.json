@@ -1,8 +1,8 @@
 {
   "name": "trivali",
   "displayName": "Trivali",
-  "version": "0.1.0",
-  "description": "Conector de Trivali para superadmins: crea y gestiona usuarios administrativos, audita accesos y revisa el cumplimiento de rondas.",
+  "version": "0.2.0",
+  "description": "Conector de Trivali para superadmins, el equipo Trivali y administradores de comunidad: consultas de tareas, rondas, finanzas y reservas, auditoría de accesos y gestión de usuarios administrativos.",
   "author": {
     "name": "Trivali",
     "url": "https://trivali.app"
